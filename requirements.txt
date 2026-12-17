@@ -1,0 +1,6 @@
+@"
+ollama
+pydantic
+chromadb
+pytest
+"@ | Set-Content -Path requirements.txt -Encoding UTF8
